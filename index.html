@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>/* mold spelling: update saved choices */(function(){try{var o='Mo'+'uld',m=["Mold on window sills or behind curtains"].map(function(x){return [x.replace('Mold',o),x]});for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i),v=localStorage.getItem(k),n=v;if(!v||v.indexOf(o)<0)continue;for(var j=0;j<m.length;j++){n=n.split(JSON.stringify(m[j][0])).join(JSON.stringify(m[j][1]));}if(n!==v)localStorage.setItem(k,n);}}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
@@ -825,12 +825,12 @@ const SECTIONS = [
   ]
 },
 {
-  id:'damp-moisture-mould', name:'Damp / Moisture / Mould',
+  id:'damp-moisture-mold', name:'Damp / Moisture / Mold',
   intro:'Moisture problems are frequently the biggest gap between what a casual viewing notices and what is actually present. Use your sense of smell as well as sight.',
   checks:[
     {
       id:'damp-smell', topic:'Musty or damp smell', risk:'high',
-      requirement:'No room should have a persistent musty, damp or mouldy smell.',
+      requirement:'No room should have a persistent musty, damp or moldy smell.',
       lookFor:['A musty smell in any room, especially bathrooms, kitchens, basements and closets','A smell that is stronger in one specific area than the rest of the property'],
       howTo:['Stand quietly in each room for a moment and notice the smell before looking at anything else','Open a closet or cupboard door and check for smell differences from the main room'],
       snagSpot:'A musty smell may indicate moisture that is not visible yet, for example inside a wall cavity or under flooring. Trust your nose as much as your eyes.'
@@ -843,11 +843,11 @@ const SECTIONS = [
       snagSpot:'A stain with fresh paint immediately around it, but not beyond it, often means a leak was covered rather than fixed. Ask when the stain first appeared and what was done about it.'
     },
     {
-      id:'damp-visible-mould', topic:'Visible mould growth', risk:'critical',
-      requirement:'There should be no visible mould growth, particularly in bathrooms, kitchens and any poorly ventilated space.',
-      lookFor:['Black, green or white spotting on walls, ceilings, grout or window frames','Mould on window sills or behind curtains','A recently cleaned or freshly painted patch that could be hiding a mould issue'],
+      id:'damp-visible-mold', topic:'Visible mold growth', risk:'critical',
+      requirement:'There should be no visible mold growth, particularly in bathrooms, kitchens and any poorly ventilated space.',
+      lookFor:['Black, green or white spotting on walls, ceilings, grout or window frames','Mold on window sills or behind curtains','A recently cleaned or freshly painted patch that could be hiding a mold issue'],
       howTo:['Check bathroom ceilings, shower grout, window frames and any built-in wardrobes','Look behind curtains and blinds where condensation commonly collects'],
-      snagSpot:'A very freshly cleaned bathroom, and nowhere else in the house, can sometimes mean mould was addressed just before the viewing rather than as routine cleaning. It is a reasonable, low-key question to ask.'
+      snagSpot:'A very freshly cleaned bathroom, and nowhere else in the house, can sometimes mean mold was addressed just before the viewing rather than as routine cleaning. It is a reasonable, low-key question to ask.'
     },
     {
       id:'damp-condensation', topic:'Condensation and ventilation', risk:'medium',
@@ -1172,7 +1172,7 @@ const SECTIONS = [
     },
     {
       id:'gen-odours', topic:'General odours', risk:'low',
-      requirement:'Beyond the specific damp and mould checks, the property should have no persistent unusual odour.',
+      requirement:'Beyond the specific damp and mold checks, the property should have no persistent unusual odour.',
       lookFor:['Strong air freshener or scented candle use, which can sometimes mask an underlying smell','Any odour that seems inconsistent with a clean, well-ventilated home'],
       howTo:['Notice whether strong fragrance is present throughout the viewing, and consider asking to revisit without advance notice if concerned']
     },
@@ -1221,7 +1221,7 @@ const BLIND_SPOT_CHECK = [
     id:'bs2', topic:'Musty or damp smell',
     lookFor:'Stand in each main room, especially bathrooms, kitchens and any lower-level or basement space, and notice the smell.',
     options:[
-      {label:'I noticed a musty, damp or mouldy smell', found:true},
+      {label:'I noticed a musty, damp or moldy smell', found:true},
       {label:'No unusual smell in any room', found:false},
       {label:"I didn't pay attention to smell", found:true}
     ],
